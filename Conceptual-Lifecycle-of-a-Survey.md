@@ -17,6 +17,8 @@ As developers, we need to better understand all of the actions that users can ta
 **Survey Deployment:**
 * Sharing through link 
 * Sharing through invitation: by adding specific email
+* Sharing on social media: facebook, linkedin, etc.
+* Sharing via QR Code 
 
 **Response Submission:**
 * Produce report on a rolling basis. As responses are being submitted, creator can have the ability to view the status of the response collection. 
