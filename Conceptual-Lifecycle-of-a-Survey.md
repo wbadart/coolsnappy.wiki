@@ -1,11 +1,11 @@
 
-We have separated the lifecycle of a survey into four main steps, as shown in #2: 
+We have separated the lifecycle of a survey into four main steps, as shown in [#2](https://github.com/wbadart/coolsnappy/issues/2): 
 1. Survey Creation
 2. Survey Deployment 
 3. Response Submission
 4. Survey Closure 
 
-As developers, we need to better understand all of the actions that users can take on surveys to design accurate implementations of those actions. As a primary step towards achieving this goal, we have decided to break each of these four steps into smaller ones - to compartmentalize the problem further, as discussed in #4. 
+As developers, we need to better understand all of the actions that users can take on surveys to design accurate implementations of those actions. As a primary step towards achieving this goal, we have decided to break each of these four steps into smaller ones - to compartmentalize the problem further, as discussed in [#4](https://github.com/wbadart/coolsnappy/issues/4). 
 
 **Survey Creation:**
 * Adding collaborators/co-creators. Need to decide if there will be a limit on potential collaborators or if there will be unlimited collaborators.
