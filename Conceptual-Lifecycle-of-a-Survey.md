@@ -21,7 +21,7 @@ As developers, we need to better understand all of the actions that users can ta
 **Response Submission:**
 * Produce report on a rolling basis. As responses are being submitted, creator can have the ability to view the status of the response collection. 
 *  Ability to add links or upload documents as responses. 
-*  Ensure some sort of response collection check. For example user can specify that they need 50 responses or 
+*  Ensure some sort of response collection check. For example user can specify that they need 50 responses or restrict responses from each invitee through email to one response.  
 
 **Survey Closure:**
 * Produce final report so creator can view results. 
