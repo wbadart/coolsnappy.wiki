@@ -24,7 +24,7 @@ As developers, we need to better understand all of the actions that users can ta
 * View individual answers as well as collective results. 
 * Produce report on a rolling basis. As responses are being submitted, creator can have the ability to view the status of the response collection. 
 *  Ability to add links or upload documents as responses. 
-*  Ensure some sort of response collection check. For example user can specify that they need 50 responses or restrict responses from each invitee through email to one response.  
+*  Ensure some sort of response collection check. For example user can specify that they need 50 responses or restrict responses for each invitee to one response.  
 * Data and Analysis Options: Response trend (how many per day) and more? 
 
 **Survey Closure:**
