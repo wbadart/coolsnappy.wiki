@@ -13,6 +13,7 @@ As developers, we need to better understand all of the actions that users can ta
 * Different types of survey answers: required and optional, multiple choice/checkbox/dropdown, short or long answer, anonymous or not, and more. 
 * Enable re-editing of survey. Ability to save the survey as a draft and return to add more/make changes.
 * Preview page so the user can see what the survey will look like to those that will need to complete it.  
+* Include option to allow users to overwrite/resubmit their responses
 
 **Survey Deployment:**
 * Sharing through link 
@@ -21,6 +22,8 @@ As developers, we need to better understand all of the actions that users can ta
 * Sharing via QR Code 
 
 **Response Submission:**
+* Allow user to be able to get receipt of their responses
+* Allow user to re-submit responses (begin from checkpoint: all their previous answers available/autofilled)
 * View individual answers as well as collective results. 
 * Produce report on a rolling basis. As responses are being submitted, creator can have the ability to view the status of the response collection. 
 *  Ability to add links or upload documents as responses. 
