@@ -35,3 +35,5 @@ As developers, we need to better understand all of the actions that users can ta
 * Produce final report so creator can view results. 
 * Closed/archived survey can be re-opened.
 * Closed/archived survey can be duplicated to produce new survey that can be re-edited. Old survey functions as a template for the new one. 
+* Export results as CSV/Excel - user can choose what to do with data
+* Produce report option: user specifies what type of format they want for each question (e.g: pie chart for q1) and export as pdf a polished report of results
