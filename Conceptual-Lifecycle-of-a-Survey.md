@@ -9,6 +9,7 @@ As developers, we need to better understand all of the actions that users can ta
 
 **Survey Creation:**
 * Adding collaborators/co-creators. Need to decide if there will be a limit on potential collaborators or if there will be unlimited collaborators.
+* Survey Reviewers: Option A - Use draft/preview version of survey. Highlight portions and make comments on changes. B - Review section where the original creator approves or rejects the proposed edits. Original creator controls sharing permissions. 
 * Survey Templates? 
 * Different types of survey answers: required and optional, multiple choice/checkbox/dropdown, short or long answer, anonymous or not, and more. 
 * Enable re-editing of survey. Ability to save the survey as a draft and return to add more/make changes.
